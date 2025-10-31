@@ -1,0 +1,80 @@
+{
+  "ollama_generate": [
+    {
+      "duration_ms": 182741.0038000089,
+      "timestamp": 1760825447.409092,
+      "success": false,
+      "context": {
+        "function_name": "call_ollama_generate",
+        "module": "core.llm_client",
+        "args_count": 2,
+        "kwargs_count": 0,
+        "memory_delta_mb": 0.75,
+        "cpu_user_delta": 0.0625,
+        "cpu_system_delta": 0.015625,
+        "error_type": "KeyboardInterrupt",
+        "error_message": ""
+      }
+    },
+    {
+      "duration_ms": 10447.065399988787,
+      "timestamp": 1760827739.5665665,
+      "success": true,
+      "context": {
+        "function_name": "call_ollama_generate",
+        "module": "core.llm_client",
+        "args_count": 2,
+        "kwargs_count": 0,
+        "memory_delta_mb": 0.0859375,
+        "cpu_user_delta": 0.015625,
+        "cpu_system_delta": 0.0
+      }
+    },
+    {
+      "duration_ms": 16285.808000000543,
+      "timestamp": 1760913367.8264937,
+      "success": true,
+      "context": {
+        "function_name": "call_ollama_generate",
+        "module": "codeinsight.core.llm_client",
+        "args_count": 2,
+        "kwargs_count": 0,
+        "memory_delta_mb": 0.1328125,
+        "cpu_user_delta": 0.03125,
+        "cpu_system_delta": 0.03125
+      }
+    }
+  ],
+  "retrieve": [
+    {
+      "duration_ms": 0.6104000058257952,
+      "timestamp": 1760913349.4882135,
+      "success": true,
+      "context": {
+        "function_name": "retrieve",
+        "module": "codeinsight.core.retriever",
+        "args_count": 3,
+        "kwargs_count": 0,
+        "memory_delta_mb": 0.00390625,
+        "cpu_user_delta": 0.0,
+        "cpu_system_delta": 0.0
+      }
+    }
+  ],
+  "answer_query": [
+    {
+      "duration_ms": 18338.287099999434,
+      "timestamp": 1760913367.8265398,
+      "success": true,
+      "context": {
+        "function_name": "answer_query",
+        "module": "codeinsight.core.llm_client",
+        "args_count": 3,
+        "kwargs_count": 0,
+        "memory_delta_mb": 0.79296875,
+        "cpu_user_delta": 0.03125,
+        "cpu_system_delta": 0.03125
+      }
+    }
+  ]
+}

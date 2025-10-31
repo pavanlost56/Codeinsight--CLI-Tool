@@ -1,0 +1,36 @@
+# MANIFEST.in - Include non-Python files in the package
+
+# Include configuration files
+include configs/*.yaml
+include configs/*.yml
+
+# Include documentation
+include README.md
+include LICENSE
+
+# Include requirements
+include requirements.txt
+include dev-requirements.txt
+
+# Include Makefile
+include Makefile
+
+# Include test fixtures
+recursive-include tests/fixtures *
+
+# Exclude development and build artifacts
+global-exclude __pycache__/*
+global-exclude *.py[co]
+global-exclude .pytest_cache/*
+global-exclude *.egg-info/*
+global-exclude build/*
+global-exclude dist/*
+
+# Exclude data directories (these are created at runtime)
+prune data/db/*
+prune data/docs/*
+
+# Include empty data directories structure
+include data/.gitkeep
+include data/db/.gitkeep
+include data/docs/.gitkeep
